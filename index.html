@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- ========================= HEADER ========================= -->
+<header class="header">
+    <div class="container nav-wrapper">
+        <div class="logo">YourName</div>
+
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#mini-projects">Mini Projects</a>
+            <a href="#major-projects">Major Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#mini-projects">Mini Projects</a>
+        <a href="#major-projects">Major Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</header>
+
+<!-- ========================= HERO ========================= -->
+<section id="home" class="hero">
+    <div class="container hero-content">
+        <div class="hero-left">
+            <h1>Hello, I'm <span class="accent">Your Name</span></h1>
+            <p class="tagline">Frontend Developer • UI/UX Designer</p>
+            <p class="subline">I build clean, fast & accessible web experiences.</p>
+
+            <div class="hero-buttons">
+                <a href="#mini-projects" class="btn primary">View Projects</a>
+                <a href="resume.pdf" class="btn outline" target="_blank">Download Resume</a>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe"
+                 alt="profile" class="profile-img">
+        </div>
+    </div>
+</section>
+
+<!-- ========================= ABOUT ========================= -->
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am a front-end developer passionate about creating visually appealing and user-friendly web applications.
+            I also teach students how to build real-world websites using HTML, CSS, JavaScript, and UI/UX principles.
+        </p>
+
+        <div class="about-grid">
+            <div class="about-card">3+ Years Experience</div>
+            <div class="about-card">Frontend Specialist</div>
+            <div class="about-card">UI/UX Designer</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= MINI PROJECTS ========================= -->
+<section id="mini-projects" class="section">
+    <div class="container">
+        <h2 class="section-title">Mini Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551033541-2075d8363c58" alt="">
+                <h3>UI Components</h3>
+                <p>HTML • CSS • JS</p>
+                <button class="btn small open-modal" data-project="UI Components">
+                    Details
+                </button>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1550439062-609e1531270e" alt="">
+                <h3>Responsive Layouts</h3>
+                <p>CSS Grid • Flexbox</p>
+                <button class="btn small open-modal" data-project="Responsive Layouts">
+                    Details
+                </button>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1537432376769-00a6a5c7c1f4" alt="">
+                <h3>JS Tools</h3>
+                <p>Vanilla JS</p>
+                <button class="btn small open-modal" data-project="JS Tools">
+                    Details
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ========================= MAJOR PROJECTS ========================= -->
+<section id="major-projects" class="section">
+    <div class="container">
+        <h2 class="section-title">Major Projects</h2>
+
+        <div class="major-project">
+            <div class="major-img">
+                <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f" alt="">
+            </div>
+
+            <div class="major-info">
+                <h3>Project A</h3>
+                <p>A complete web application with authentication, dashboard, and real UI components.</p>
+                <a href="#" class="btn primary">Live Demo</a>
+                <a href="#" class="btn outline">View Code</a>
+            </div>
+        </div>
+
+        <div class="major-project">
+            <div class="major-img">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="">
+            </div>
+
+            <div class="major-info">
+                <h3>Project B</h3>
+                <p>Responsive design system with reusable components and consistent design tokens.</p>
+                <a href="#" class="btn primary">Live Demo</a>
+                <a href="#" class="btn outline">View Code</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= SKILLS ========================= -->
+<section id="skills" class="section">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-box">
+                <h3>Frontend</h3>
+                <p>HTML, CSS, JS, Responsive Web, UI/UX</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Backend</h3>
+                <p>NodeJS Basics, REST APIs</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Tools</h3>
+                <p>Git, Figma, VS Code</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= CONTACT ========================= -->
+<section id="contact" class="section">
+    <div class="container">
+        <h2 class="section-title">Contact</h2>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Message" rows="5" required></textarea>
+            <button type="submit" class="btn primary">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="footer">
+    <p>© 2025 Your Name — All Rights Reserved</p>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <h2 id="modalTitle"></h2>
+        <p>This is a detailed explanation of the project.</p>
+        <button class="btn outline" id="closeModal">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
